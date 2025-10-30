@@ -1,0 +1,2 @@
+/usr/bin/ar qc libpr_lib.a CMakeFiles/pr_lib.dir/src/AdjacencyList.cpp.o
+/usr/bin/ranlib libpr_lib.a

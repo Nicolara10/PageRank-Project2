@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/nicholaslara/Downloads/Image Processing Spring 2024/src/CLionProjects/P2-Catch-Template/build/_deps/catch2-subbuild/CMakeFiles/catch2-populate"
+		},
+		{
+			"file" : "/Users/nicholaslara/Downloads/Image Processing Spring 2024/src/CLionProjects/P2-Catch-Template/build/_deps/catch2-subbuild/CMakeFiles/catch2-populate.rule"
+		},
+		{
+			"file" : "/Users/nicholaslara/Downloads/Image Processing Spring 2024/src/CLionProjects/P2-Catch-Template/build/_deps/catch2-subbuild/CMakeFiles/catch2-populate-complete.rule"
+		},
+		{
+			"file" : "/Users/nicholaslara/Downloads/Image Processing Spring 2024/src/CLionProjects/P2-Catch-Template/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-build.rule"
+		},
+		{
+			"file" : "/Users/nicholaslara/Downloads/Image Processing Spring 2024/src/CLionProjects/P2-Catch-Template/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-configure.rule"
+		},
+		{
+			"file" : "/Users/nicholaslara/Downloads/Image Processing Spring 2024/src/CLionProjects/P2-Catch-Template/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-download.rule"
+		},
+		{
+			"file" : "/Users/nicholaslara/Downloads/Image Processing Spring 2024/src/CLionProjects/P2-Catch-Template/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-install.rule"
+		},
+		{
+			"file" : "/Users/nicholaslara/Downloads/Image Processing Spring 2024/src/CLionProjects/P2-Catch-Template/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-mkdir.rule"
+		},
+		{
+			"file" : "/Users/nicholaslara/Downloads/Image Processing Spring 2024/src/CLionProjects/P2-Catch-Template/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-patch.rule"
+		},
+		{
+			"file" : "/Users/nicholaslara/Downloads/Image Processing Spring 2024/src/CLionProjects/P2-Catch-Template/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-test.rule"
+		},
+		{
+			"file" : "/Users/nicholaslara/Downloads/Image Processing Spring 2024/src/CLionProjects/P2-Catch-Template/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"catch2-populate"
+		],
+		"name" : "catch2-populate"
+	}
+}
